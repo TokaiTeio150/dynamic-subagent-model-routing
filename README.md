@@ -1,6 +1,7 @@
 # 子代理模型动态跟随（Dynamic subagent models）
 
 [![CI](https://github.com/TokaiTeio150/dynamic-subagent-model-routing/actions/workflows/ci.yml/badge.svg)](https://github.com/TokaiTeio150/dynamic-subagent-model-routing/actions/workflows/ci.yml)
+[![npm version](https://img.shields.io/npm/v/dsh-dynamic-subagent-model-routing.svg)](https://www.npmjs.com/package/dsh-dynamic-subagent-model-routing)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
 一个面向 **DeepSeek Harness（DSH）** 的开源 Host 插件。它不改 DSH 安装包，让子代理的显式可选模型和实际派发授权共同跟随当前模型目录，不再需要手工维护 `allowedModels`。已针对 **DSH 0.3.0-rc.3** 验证。
@@ -29,7 +30,23 @@
 
 需要 Node.js 运行时的 DSH Desktop；插件本身没有第三方依赖，也无需构建。
 
-### 从源码克隆（推荐）
+### 通过 npm（推荐）
+
+插件已发布到公共 npm registry，包名为 [`dsh-dynamic-subagent-model-routing`](https://www.npmjs.com/package/dsh-dynamic-subagent-model-routing)：
+
+```powershell
+npm install dsh-dynamic-subagent-model-routing
+```
+
+也可以只下载 tarball 而不安装到当前项目：
+
+```powershell
+npm pack dsh-dynamic-subagent-model-routing
+```
+
+下载后解压生成的 `.tgz`，在 DSH 的 **插件 → 添加插件** 中选择解压出的 `package` 目录；也可以在插件管理器中直接使用 npm 包名安装。
+
+### 从源码克隆
 
 ```powershell
 git clone https://github.com/TokaiTeio150/dynamic-subagent-model-routing.git
@@ -39,10 +56,10 @@ git clone https://github.com/TokaiTeio150/dynamic-subagent-model-routing.git
 
 ### 从 Release 下载
 
-在 [GitHub Releases](https://github.com/TokaiTeio150/dynamic-subagent-model-routing/releases/latest) 下载 `local-dynamic-subagent-model-routing-1.0.0.tgz`。它是 npm 打包的可移植插件包，不是需要安装的 npm 依赖：
+在 [GitHub Releases](https://github.com/TokaiTeio150/dynamic-subagent-model-routing/releases/latest) 下载 `dsh-dynamic-subagent-model-routing-1.0.1.tgz`。它是 npm 打包的可移植插件包：
 
 ```powershell
-tar -xzf local-dynamic-subagent-model-routing-1.0.0.tgz
+tar -xzf dsh-dynamic-subagent-model-routing-1.0.1.tgz
 ```
 
 解压后把得到的 `package` 目录交给 **插件 → 添加插件**。
@@ -92,4 +109,4 @@ npm run test:integration
 
 **Dynamic subagent models** is a small, community-maintained Host plugin for DeepSeek Harness. It keeps the models explicitly available to subagents in sync with DSH's live provider catalogs, using the same route snapshot for discovery and dispatch authorization. It is validated with DSH `0.3.0-rc.3` on Windows; this is not an official DeepSeek plugin.
 
-Clone this repository or unpack the release tarball, then choose the directory containing `package.json` in **Plugins → Add plugin**. Enable subagent model selection and configure `modelSelection: true` on the delegation tools you want to select models with. The plugin itself has no third-party dependencies. Run `npm test` for the 15 unit checks; runtime integration commands and prerequisites are described above. Licensed under [MIT](LICENSE).
+Install from npm with `npm install dsh-dynamic-subagent-model-routing`, or clone this repository / unpack the release tarball and choose the directory containing `package.json` in **Plugins → Add plugin**. Enable subagent model selection and configure `modelSelection: true` on the delegation tools you want to select models with. The plugin itself has no third-party dependencies. Run `npm test` for the 15 unit checks; runtime integration commands and prerequisites are described above. Licensed under [MIT](LICENSE).

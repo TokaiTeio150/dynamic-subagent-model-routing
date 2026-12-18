@@ -1,6 +1,6 @@
 {
-  "name": "@local/dynamic-subagent-model-routing",
-  "version": "1.0.0",
+  "name": "dsh-dynamic-subagent-model-routing",
+  "version": "1.0.1",
   "description": "Keep explicit subagent model routes in sync with DSH's live LLM catalogs.",
   "license": "MIT",
   "author": "TokaiTeio150",
@@ -21,6 +21,10 @@
     "ai-agents"
   ],
   "type": "module",
+  "publishConfig": {
+    "access": "public",
+    "registry": "https://registry.npmjs.org/"
+  },
   "scripts": {
     "test": "node --test --test-isolation=none test/dynamic-routes.test.js",
     "test:integration": "node test/run-integration.mjs"
