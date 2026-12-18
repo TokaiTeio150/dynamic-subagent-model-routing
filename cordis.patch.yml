@@ -1,0 +1,5 @@
+# Host-only policy for explicit subagent model routes.
+- insert:
+    - id: dynamic-subagent-model-routing
+      name: '@local/dynamic-subagent-model-routing'
+      config: {}

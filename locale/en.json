@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Dynamic subagent models",
+    "description": "Keep the models explicitly available to subagents in sync with DSH's live provider catalogs. Newly advertised models become selectable and removed ones lose authorization. Enable subagent model selection first: while this plugin is active, the live catalog replaces the manual allowlist; with the global switch off, only the parent's current route is permitted. The plugin does not enable subagent tools or change default child routes."
+  }
+}

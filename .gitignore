@@ -1,0 +1,10 @@
+# Installed dependencies and generated packages
+/node_modules/
+/dist/
+/.npm-cache/
+
+# Internal design notes, working ledgers, and local editor/runtime files
+/docs/
+*.log
+.DS_Store
+Thumbs.db

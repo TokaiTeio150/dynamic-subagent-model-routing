@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 36 36" role="img" aria-labelledby="title">
+  <title id="title">Dynamic subagent models</title>
+  <g fill="none" stroke="#4D7088" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M18 12.4V15.4"/>
+    <path d="M18 15.4C18 19.7 8 18.5 8 25.3"/>
+    <path d="M18 15.4C18 19.7 28 18.5 28 25.3"/>
+  </g>
+  <circle cx="18" cy="9" r="3.4" fill="#2B8A83"/>
+  <circle cx="8" cy="28.4" r="3.1" fill="#4B6F9B"/>
+  <circle cx="28" cy="28.4" r="3.1" fill="#4B6F9B"/>
+  <g fill="none" stroke="#D08A3E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M11.1 7.8A7 7 0 0 1 24.9 7.8"/>
+    <path d="M24.4 5.1L25.1 8.1L22.2 8.7"/>
+  </g>
+</svg>
